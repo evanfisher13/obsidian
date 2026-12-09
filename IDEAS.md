@@ -7,7 +7,6 @@
 ### Tuesday
 
 ### Wednesday
-- BHRC
 - 8:30am PT
 - Update Vacation tracker at work
 - Thai Diner Dinner with Cathy
