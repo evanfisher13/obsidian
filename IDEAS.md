@@ -19,8 +19,6 @@
 ### Friday
 - New Year's Plans
 - Order new wood to carve a spoon
-- Computer Backup
-- Obsidian
 ### Saturday
 - Crown Heights 
 - Personal Site
