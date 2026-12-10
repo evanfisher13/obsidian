@@ -9,9 +9,3 @@ Embracing purposelessness
 The answer is oftentimes right in your hands 
 
 
-Dating
-Stuff going on with Mom
-A year at Morning Brew
-A year post Mitch
-How are the roomies 
-New Year’s resolutions
