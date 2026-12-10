@@ -2,10 +2,7 @@
 - Charles Tyrwhitt visit for white dress shirts
 - Planning out schedule
 	- [[Therapy Topics]]
-	- [[Goals for Myself]]
-
-Cronometer
-
+	- [[Goals for Myself]
 
 ## This Week
 ### Monday
