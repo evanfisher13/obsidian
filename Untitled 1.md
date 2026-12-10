@@ -9,7 +9,6 @@ Embracing purposelessness
 The answer is oftentimes right in your hands 
 
 
-## dinner topics
 Dating
 Stuff going on with Mom
 A year at Morning Brew

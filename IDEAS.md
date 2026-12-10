@@ -7,8 +7,7 @@
 ### Tuesday
 
 ### Wednesday
-- Update Vacation tracker at work
-- Thai Diner Dinner with Cathy
+
 ### Thursday
 - Charles Tyrwhitt visit for white dress shirts
 - Planning out schedule

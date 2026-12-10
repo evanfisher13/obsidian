@@ -1035,12 +1035,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "IDEAS.md",
+                "file": "Untitled 1.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "IDEAS"
+              "title": "Untitled 1"
             }
           }
         ],
@@ -1180,9 +1180,9 @@
   },
   "active": "824691c1febf531a",
   "lastOpenFiles": [
+    "IDEAS.md",
     "Untitled 1.md",
     "Therapy/Therapy Topics.md",
-    "IDEAS.md",
     "Reference/Christmas Ideas.md",
     "Groceries.md",
     "Reference/Records.md",
