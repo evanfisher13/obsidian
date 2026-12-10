@@ -1042,9 +1042,23 @@
               "icon": "lucide-file",
               "title": "IDEAS"
             }
+          },
+          {
+            "id": "9c82c8a2045386ba",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Physical Therapy.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Physical Therapy"
+            }
           }
         ],
-        "currentTab": 73
+        "currentTab": 74
       }
     ],
     "direction": "vertical"
@@ -1178,17 +1192,17 @@
       "periodic-notes:Open this week": false
     }
   },
-  "active": "824691c1febf531a",
+  "active": "9c82c8a2045386ba",
   "lastOpenFiles": [
-    "Untitled 1.md",
     "IDEAS.md",
+    "Physical Therapy.md",
+    "Untitled 1.md",
     "Therapy/Therapy Topics.md",
     "Reference/Christmas Ideas.md",
     "Groceries.md",
     "Reference/Records.md",
     "Reference/Items I Want.md",
     "Explore/Shows & Movies.md",
-    "Untitled.md",
     "Can you look up the Arsenal score?.md",
     "Japan-Korea Trip Planning.md",
     "Dev/Personal Site To Do.md",

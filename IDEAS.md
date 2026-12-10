@@ -1,4 +1,10 @@
 ## Today
+- Charles Tyrwhitt visit for white dress shirts
+- Planning out schedule
+	- [[Therapy Topics]]
+	- [[Goals for Myself]]
+
+Cronometer
 
 
 ## This Week
@@ -9,10 +15,7 @@
 ### Wednesday
 
 ### Thursday
-- Charles Tyrwhitt visit for white dress shirts
-- Planning out schedule
-	- [[Therapy Topics]]
-	- [[Goals for Myself]]
+
 ### Friday
 - New Year's Plans
 - Order new wood to carve a spoon
