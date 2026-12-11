@@ -1,8 +1,6 @@
 ## Today
-- Charles Tyrwhitt visit for white dress shirts
-- Planning out schedule
-	- [[Therapy Topics]]
-	- [[Goals for Myself]
+- Fidelity Cash Management transferring - [[Credits & Debits]]
+- Request Debit card
 
 ## This Week
 ### Monday
@@ -15,19 +13,19 @@
 
 ### Friday
 - New Year's Plans
-- Order new wood to carve a spoon
+- Planning out schedule
+	- [[Therapy Topics]]
+	- [[Goals for Myself]]
 ### Saturday
-- Crown Heights 
+- Yorkville
+- Charles Tyrwhitt visit for white dress shirts
 - Personal Site
 - Fidelity HSA receipts
-- Fidelity Cash Management transferring - [[Credits & Debits]]
-- Request Debit card
 ### Sunday 
 - BHRC
-- Yorkville
 - 1pm-4pm Sean’s bday party
 - Password Manager
-
+- Order new wood to carve a spoon
 ## Backlog
 ### Personal
 - Edit Photos before 1/5
@@ -39,6 +37,9 @@
 - Pokemon cards
 - Apartment Conversation
 - Snowboard tuning 
+- Explore Crown Heights
+- Explore Flatbush
+- Explore Bed Stuy?
 
 ### Activities/Appointments
 12/15/26 - 2pm therapy
