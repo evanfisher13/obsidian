@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "IDEAS.md",
+                "file": "Credits & Debits.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "IDEAS"
+              "title": "Credits & Debits"
             }
           }
         ]
@@ -183,6 +183,7 @@
   },
   "active": "136c742be820a430",
   "lastOpenFiles": [
+    "IDEAS.md",
     "Physical Therapy.md",
     "Untitled.md",
     "Templates/Weekly Note.md",
@@ -201,7 +202,6 @@
     "Resisting Erasure.md",
     "Scratch.md",
     "Untitled 1.md",
-    "IDEAS.md",
     "PW's.md",
     "Reference/Christmas Ideas.md",
     "Reference/Items I Want.md",

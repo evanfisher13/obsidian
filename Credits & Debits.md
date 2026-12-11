@@ -8,11 +8,6 @@
 - Rent
 - Ally
 - Venmo
-- Con Ed
-- Chase Credit Cards
-- Bank of America Credit Cards
-- National Grid
-- Verizon
 - IRS
 
 ## Ally
