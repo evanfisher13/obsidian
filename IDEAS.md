@@ -1,6 +1,10 @@
 ## Today
-- Fidelity Cash Management transferring - [[Credits & Debits]]
-- Request Debit card
+- Fidelity HSA receipts
+- Yorkville
+- New Year's Plans
+- Charles Tyrwhitt visit for white dress shirts
+- Get $240 for Leo
+- Personal Site
 
 ## This Week
 ### Monday
@@ -12,25 +16,19 @@
 ### Thursday
 
 ### Friday
-- New Year's Plans
-- Planning out schedule
-	- [[Therapy Topics]]
-	- [[Goals for Myself]]
+
 ### Saturday
-- Yorkville
-- Charles Tyrwhitt visit for white dress shirts
-- Personal Site
-- Fidelity HSA receipts
+
 ### Sunday 
 - BHRC
 - 1pm-4pm Sean’s bday party
 - Password Manager
-- Order new wood to carve a spoon
+- Clean bathroom
 ## Backlog
 ### Personal
 - Edit Photos before 1/5
 - Find a spa 
-- Supplements 
+- Supplements (CVS)
 - New Substack 
 - Tell mom about Ask Gala (not attending)
 - Professional photos
@@ -43,8 +41,9 @@
 
 ### Activities/Appointments
 12/15/26 - 2pm therapy
-12/15/26 - 5:20pm cardiology appointment 
 12/16/26 - 7am PT
+12/17/26 - 5:30pm haircut
+12/29/26 - 5pm cardiology appointment 
 1/5/27 - Orthopedist Appt
 3/20/27 - Ask Gala in Richmond
 10/20/27 - derm appointment 
