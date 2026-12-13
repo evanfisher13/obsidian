@@ -1,11 +1,13 @@
 ## Today
 - New Year's Plans
 - Charles Tyrwhitt visit for white dress shirts
-- Personal Site
 - BHRC
 - 1pm-4pm Sean’s bday party
 - Password Manager
 - Clean bathroom
+- Website
+	- Git Lint check
+	- Add suggestions to GitHub Issues
 ## This Week
 ### Monday
 

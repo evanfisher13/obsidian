@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Dev/Personal Site To Do.md",
+                "file": "IDEAS.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Personal Site To Do"
+              "title": "IDEAS"
             }
           }
         ]
@@ -183,6 +183,7 @@
   },
   "active": "136c742be820a430",
   "lastOpenFiles": [
+    "Dev/Personal Site To Do.md",
     "IDEAS.md",
     "Templates/Weekly Note.md",
     "Credits & Debits.md",
@@ -193,7 +194,6 @@
     "Templates/Untitled",
     "Templates",
     "Dev/Recipease.md",
-    "Dev/Personal Site To Do.md",
     "Dev/GitHub Recovery Codes.md",
     "Dev/JetBrains PW.md",
     "Dev/AWS IAM User.md",
