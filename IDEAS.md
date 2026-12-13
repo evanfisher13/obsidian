@@ -1,11 +1,11 @@
 ## Today
-- Fidelity HSA receipts
-- Yorkville
 - New Year's Plans
 - Charles Tyrwhitt visit for white dress shirts
-- Get $240 for Leo
 - Personal Site
-
+- BHRC
+- 1pm-4pm Sean’s bday party
+- Password Manager
+- Clean bathroom
 ## This Week
 ### Monday
 
@@ -20,16 +20,15 @@
 ### Saturday
 
 ### Sunday 
-- BHRC
-- 1pm-4pm Sean’s bday party
-- Password Manager
-- Clean bathroom
+
 ## Backlog
 ### Personal
 - Edit Photos before 1/5
 - Find a spa 
-- Supplements (CVS)
+- Supplements (and CVS prescription pickup)
 - New Substack 
+- Fidelity HSA receipts
+	- Ask for receipts from Finish Line and get one from last visit
 - Tell mom about Ask Gala (not attending)
 - Professional photos
 - Pokemon cards
