@@ -1,34 +1,34 @@
 ## Today
-- New Year's Plans
-- Charles Tyrwhitt visit for white dress shirts
-- BHRC
-- 1pm-4pm Sean’s bday party
-- Password Manager
 - Clean bathroom
-- Website
-	- Git Lint check
-	- Add suggestions to GitHub Issues
+- Try on suit
+- PT/roll/stretch/abs
+- Personal site?
+- Journal 
+- Dempsey reigstry
 ## This Week
 ### Monday
 
 ### Tuesday
-
+- 2pm Therapy [[Therapy Topics]]
+- 5pm HH
+- Target 
 ### Wednesday
-
+- 7am PT
+- Edit photos before 1/5
 ### Thursday
-
+- 5:30pm Haircut
+- Omar shows up
+- Find a spa
 ### Friday
-
+- 4:30pm train to Princeton
 ### Saturday
-
+- New Substack
+- Dempsey’s wedding
 ### Sunday 
-
+- 10am train to NYC
+- 3pm basketball game 
 ## Backlog
 ### Personal
-- Edit Photos before 1/5
-- Find a spa 
-- Supplements (and CVS prescription pickup)
-- New Substack 
 - Fidelity HSA receipts
 	- Ask for receipts from Finish Line and get one from last visit
 - Tell mom about Ask Gala (not attending)
