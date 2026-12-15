@@ -1,17 +1,16 @@
 ## Today
 - Clean bathroom
-- Try on suit
-- PT/roll/stretch/abs
-- Personal site?
+- roll/stretch/abs
 - Journal 
-- Dempsey reigstry
+- 2pm Therapy [[Therapy Topics]]
+- Men’s warehouse 
+- 5pm HH
+- Target 
 ## This Week
 ### Monday
 
 ### Tuesday
-- 2pm Therapy [[Therapy Topics]]
-- 5pm HH
-- Target 
+
 ### Wednesday
 - 7am PT
 - Edit photos before 1/5
