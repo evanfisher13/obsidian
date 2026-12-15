@@ -4,8 +4,9 @@
 	- Job
 	- Just stopped seeing someone 
 - Eve
-- Boundaries with Sex
-- New Years Plans stress
+- Boundaries with Sex with myself
+
+- plan something for Jan 1
 
 ## Later
 - how to approach dating in the future

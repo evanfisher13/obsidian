@@ -1,8 +1,6 @@
 ## Today
 - Clean bathroom
-- roll/stretch/abs
 - Journal 
-- 2pm Therapy [[Therapy Topics]]
 - Men’s warehouse 
 - 5pm HH
 - Target 

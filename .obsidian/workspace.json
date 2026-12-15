@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "IDEAS.md",
+                "file": "Therapy/Therapy Topics.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "IDEAS"
+              "title": "Therapy Topics"
             }
           }
         ]
@@ -183,8 +183,9 @@
   },
   "active": "136c742be820a430",
   "lastOpenFiles": [
-    "Dev/Personal Site To Do.md",
     "IDEAS.md",
+    "Therapy/Therapy Topics.md",
+    "Dev/Personal Site To Do.md",
     "Templates/Weekly Note.md",
     "Credits & Debits.md",
     "Physical Therapy.md",
@@ -206,7 +207,6 @@
     "PW's.md",
     "Reference/Christmas Ideas.md",
     "Reference/Items I Want.md",
-    "Therapy/Therapy Topics.md",
     "2026 Second Half.md",
     "San Diego.md",
     "Richmond ideas.md",
