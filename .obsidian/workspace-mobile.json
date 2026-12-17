@@ -1057,8 +1057,7 @@
               "title": "IDEAS"
             }
           }
-        ],
-        "currentTab": 74
+        ]
       }
     ],
     "direction": "vertical"
@@ -1192,7 +1191,7 @@
       "periodic-notes:Open this week": false
     }
   },
-  "active": "9c82c8a2045386ba",
+  "active": "19cc3a8d31578cf2",
   "lastOpenFiles": [
     "Dev/Dev Ideas + AI.md",
     "IDEAS.md",

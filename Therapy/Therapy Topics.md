@@ -1,9 +1,7 @@
 ## More Immediate
-- Lily and others 
 - Marketing myself to people (and women)
 	- Job
 	- Just stopped seeing someone 
-- Eve
 - Boundaries with Sex with myself
 
 - plan something for Jan 1

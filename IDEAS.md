@@ -1,21 +1,25 @@
 ## Today
-- Clean bathroom
-- Journal 
-- Men’s warehouse 
-- 5pm HH
-- Target 
+- Find a spa
+- Substack
+- text People
+	- Sarah
+	- Lily
+	- Fab
+	- Sydney
+	- Omar (getting in)
+	- Todd and barb
 ## This Week
 ### Monday
 
 ### Tuesday
 
 ### Wednesday
-- 7am PT
-- Edit photos before 1/5
+
 ### Thursday
 - 5:30pm Haircut
 - Omar shows up
 - Find a spa
+- Laundry
 ### Friday
 - 4:30pm train to Princeton
 ### Saturday
@@ -26,6 +30,7 @@
 - 3pm basketball game 
 ## Backlog
 ### Personal
+- Edit photos before 1/5
 - Fidelity HSA receipts
 	- Ask for receipts from Finish Line and get one from last visit
 - Tell mom about Ask Gala (not attending)
