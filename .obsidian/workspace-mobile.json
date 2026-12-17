@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "IDEAS.md",
+                "file": "Physical Therapy.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "IDEAS"
+              "title": "Physical Therapy"
             }
           },
           {
@@ -1193,10 +1193,10 @@
   },
   "active": "19cc3a8d31578cf2",
   "lastOpenFiles": [
-    "Dev/Dev Ideas + AI.md",
     "IDEAS.md",
-    "Therapy/Therapy Topics.md",
     "Physical Therapy.md",
+    "Dev/Dev Ideas + AI.md",
+    "Therapy/Therapy Topics.md",
     "Groceries.md",
     "Japan-Korea Trip Planning.md",
     "Credits & Debits.md",

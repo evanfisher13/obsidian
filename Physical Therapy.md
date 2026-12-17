@@ -1,9 +1,11 @@
 Everything 3x10
 
-Side Lunges 15lb dumbells
-Single leg glute bridges
-Single leg squats 
+Single Leg Bodyweight squats with goblet squat
+Walking Lunges with weight 
+Lateral lunges with double weights
+Reverse lunges (bodyweight)
 
-Forward Lunges
-Quad and ab exercise 
-Side plank leg lifts 
+Side Plank with leg raises
+Quad and core exercise
+Step up with follow through with single dumbbell
+Curtsy lunge off box with single dumbbell

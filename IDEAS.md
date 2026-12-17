@@ -1,13 +1,9 @@
 ## Today
-- Find a spa
 - Substack
-- text People
-	- Sarah
-	- Lily
-	- Fab
-	- Sydney
-	- Omar (getting in)
-	- Todd and barb
+- 5:30pm Haircut
+- Omar shows up
+- Laundry
+- Sarah email
 ## This Week
 ### Monday
 
@@ -16,14 +12,10 @@
 ### Wednesday
 
 ### Thursday
-- 5:30pm Haircut
-- Omar shows up
-- Find a spa
-- Laundry
+
 ### Friday
 - 4:30pm train to Princeton
 ### Saturday
-- New Substack
 - Dempsey’s wedding
 ### Sunday 
 - 10am train to NYC
@@ -48,6 +40,8 @@
 12/17/26 - 5:30pm haircut
 12/29/26 - 5pm cardiology appointment 
 1/5/27 - Orthopedist Appt
+1/6/27 - PT Appt
+1/7/27 - Spa appt
 3/20/27 - Ask Gala in Richmond
 10/20/27 - derm appointment 
 
