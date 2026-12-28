@@ -21,6 +21,7 @@ Trivia night
 Botanical gardens
 Game Night Fridays at Time Out Market
 Rooftop Films
+https://missymodell.substack.com/p/39-nyc-date-ideas-that-dont-include?r=25okgk&utm_medium=ios
 
 
 Top ideas

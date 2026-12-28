@@ -3,7 +3,7 @@
 - Hand sanitizer 
 - Korea - TMoney Card (Must have cash to load)
 
-[[IDEAS]]
+[[To Do]]
 ## Things to Research
 - Basic Vocab
 

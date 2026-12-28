@@ -1,10 +1,12 @@
-## Year Round
-Black pants
 Black boots
-White dress shirt
+Zara black jacket 
+Fall/winter cologne 
+Checked suitcase
+phone Screen protector 
 ## Spring
 Polos but like with texture 
-
+Candles
+Furniture 
 ## Summer
 Colorful sneakers 
 Light denim
@@ -14,7 +16,6 @@ Textured Henley
 Swimsuits
 - https://www.marinelayer.com/products/classic-stretch-selvage-shirt-49
 ## Fall
-Fall/Winter cologne and candles
 Barbour jacket - dark
 Wool bomber jacket - dark
 Suede jacket 
@@ -33,8 +34,7 @@ Statement sweater
 
 [[Japan-Korea Trip Planning]]
 ## Winter
-Zara black jacket 
-Black jeans
+
 
 ## Lower Priority
 Gray pants

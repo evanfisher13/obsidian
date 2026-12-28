@@ -9,7 +9,7 @@
   },
   "weekly": {
     "format": "yyyy-MM-DD",
-    "template": "",
+    "template": "Templates/Weekly Note.md",
     "folder": "",
     "enabled": true
   },

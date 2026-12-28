@@ -1,4 +1,9 @@
-
+- Personal Web Dev
+- Whittle
+- Salsa
+- Run
+- Spanish
+- Volunteer (running)
 ## NYC
 - Visit Rockaway Beach
 - Go to Bayville

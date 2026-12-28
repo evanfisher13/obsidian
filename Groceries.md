@@ -1,4 +1,4 @@
-[[IDEAS]]
+[[To Do]]
 
 Garlic
 Lighter 
