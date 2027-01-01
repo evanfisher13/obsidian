@@ -5,6 +5,7 @@
 - Apartment Conversation
 - Snowboard tuning 
 - Explore Flatbush
+- Dry cleaning 
 - Explore Bed Stuy?
 - I’m about 3 cycles behind on personal dev 
 - Finances and Budgeting
@@ -16,23 +17,10 @@
 	- Pull up 20 photos of the last year. Reflect on them - what was important. What was something that didn’t  work. Reflect on this next year. What are you excited about? 
 	- Transfers and such
 - Passwords
-- Seriously Prioritizing Purchases
 - Go through photos and add to clothing or baking list and just storage generally
 - Substack
 
-### Next Week
-- Bars
-	- Ohanlons
-	- St Dymphma’s
-	- Joyface
-	- Sophie’s
-	- 7B
-	- Planet Rose
-	- Drop Off Service
-
 ## Activities/Appointment
-12/29 - 6:30pm Yemenat
-12/30 - 8pm Art thing 
 1/4/27 - 9am Derm Appt
 1/5/27 - 9am Orthopedist Appt
 1/5/27 - 2pm Therapy

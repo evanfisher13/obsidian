@@ -758,7 +758,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "2026-12-27.md",
+                "file": "Groceries.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -766,7 +766,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "2026-12-27"
+              "title": "Groceries"
             }
           },
           {
@@ -984,14 +984,15 @@
   },
   "active": "df08b76ca8dcb5bc",
   "lastOpenFiles": [
-    "Therapy/Therapy Topics.md",
-    "To Do.md",
     "2026-12-27.md",
-    "Reference/Items I Want.md",
-    "Untitled.md",
+    "To Do.md",
     "Scratch.md",
-    "2026-12-20.md",
+    "Reference/Items I Want.md",
+    "Groceries.md",
     "Physical Therapy.md",
+    "Therapy/Therapy Topics.md",
+    "Untitled.md",
+    "2026-12-20.md",
     "Explore/Artists to Check Out.md",
     "Japan-Korea Trip Planning.md",
     "2027 Goals.md",
@@ -1002,7 +1003,6 @@
     "Templates/Weekly Note.md",
     "Wedding.md",
     "Dev/Dev Ideas + AI.md",
-    "Groceries.md",
     "Untitled 1.md",
     "Reference/Christmas Ideas.md",
     "Reference/Records.md",

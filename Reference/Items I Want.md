@@ -3,6 +3,7 @@ Zara black jacket
 Fall/winter cologne 
 Checked suitcase
 phone Screen protector 
+White shirts - long and shirt 
 ## Spring
 Polos but like with texture 
 Candles
