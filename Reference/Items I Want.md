@@ -1,47 +1,46 @@
+## Highest Priority
 Black boots
 Zara black jacket 
 Fall/winter cologne 
-Checked suitcase
-phone Screen protector 
 White shirts - long and shirt 
-## Spring
-Polos but like with texture 
-Candles
-Furniture 
-## Summer
-Colorful sneakers 
-Light denim
-Linen pants
-- Zara draw string trousers 
-Textured Henley
-Swimsuits
-- https://www.marinelayer.com/products/classic-stretch-selvage-shirt-49
-## Fall
+athleisure pants - can wear to gym or casually
+phone Screen protector 
+Work wear
+
+## Lower Priority Winter/Early Spring
 Barbour jacket - dark
 Wool bomber jacket - dark
-Suede jacket 
-Corduroy pants 
 Peacoat - dark
-athleisure pants
-Wider legged pants 
+Corduroy pants 
+
+## Post Move
+Checked suitcase
+Candles
+Furniture 
+
+## Spring Priority
 Knitted shirt jacket
-Thick dark gray sweater/quarter zip 
+Polos but like with texture 
+Light corduroy over shirt 
+Varsity jacket
+Elevated tracksuit
+
+## Summer
+Colorful sneakers 
+Light denim pants
+Linen pants
+- Zara draw string trousers 
+Textured shirts
+Swimsuits
+- https://www.marinelayer.com/products/classic-stretch-selvage-shirt-49
+
+## Fall
+Suede jacket 
 Olive overcoat/jacket 
 Camel overcoat
-
-Work wear
-Elevated tracksuit
 Statement sweater
 
-[[Japan-Korea Trip Planning]]
-## Winter
 
-
-## Lower Priority
-Gray pants
-Cardigans 
-Varsity jacket
-Light corduroy over shirt 
 
 ## Brands
 Marine layer
@@ -59,7 +58,6 @@ Suit supply
 COS
 - decent clack overcoat - $349
 - Pants
-
 Vuori
 ### Online
 Taylor stitch
